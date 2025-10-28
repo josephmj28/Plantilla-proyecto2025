@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="login.css">
+    
+
+</head>
+<body>
+    <section class="login">
+    <div class="login-box">
+        <h1>¡Bienvenido!</h1>
+        <h1>Inicio de sesión</h1>
+
+        
+
+        <div class="forms-container">
+            <!-- Formulario Usuario -->
+            <form id="form-usuario" class="active">
+                
+                <label for="username">Usuario:</label>
+                <input type="text" id="username" name="username" required>
+                
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" required>
+
+                <!-- Selector tipo pestaña circular -->
+                <div class="form-selector">
+                    <button type="button" id="btn-usuario" class="active-selector">Usuario</button>
+                    <button type="button" id="btn-emprendedor">Emprendedor</button>
+                </div>
+
+                <div class="buttoms">
+                    <button type="submit" class="btn-login">Iniciar sesión</button>
+                    <button type="button" class="btn-register">
+                        <a href="register_user.html">Registrarse</a>
+                    </button>
+                </div>
+            </form>
+
+            <!-- Formulario Emprendedor -->
+            <form id="form-emprendedor">
+                
+                <label for="empresa">Nombre del emprendimiento:</label>
+                <input type="text" id="empresa" name="empresa" required>
+
+                <label for="pass-emprendedor">Contraseña:</label>
+                <input type="password" id="pass-emprendedor" name="pass-emprendedor" required>
+
+                <!-- Selector tipo pestaña circular -->
+                <div class="form-selector">
+                    <button type="button" id="btn-usuario2" class="active-selector">Usuario</button>
+                    <button type="button" id="btn-emprendedor2">Emprendedor</button>
+                </div>
+
+
+                <div class="buttoms">
+                    <button type="submit" class="btn-login">Iniciar sesión</button>
+                    <button type="submit" class="btn-register">
+                        <a href="register_emprendedor.html">Registrarse</a>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+<script src="scripts.js"></script>
+</body>
+</html>

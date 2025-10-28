@@ -1,0 +1,95 @@
+.cuadrado-blanco{
+   
+    background-color:white ;
+    height: 50vh;
+    width: 800px;
+    margin: 20vh auto 0px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 15px;
+}
+
+
+
+
+
+
+.fila-formulario {
+    display: flex;
+    flex-direction: row; 
+    align-items: center; 
+    gap: 25px; 
+    width: 20rem; 
+    margin-bottom: 20px; 
+}
+
+.fila-formulario label {
+    min-width: 150px; 
+    text-align: right; 
+    flex-shrink: 0; 
+}
+
+
+.fila-formulario input[type="text"] {
+    flex-grow: 1; 
+    padding: 10px;
+    background-color: #f0f0f0; 
+    border-radius: 8px; 
+    border: 1px solid #ccc; 
+    height: 20px; 
+    transition: all 0.2s;
+}
+
+.fila-formulario input[type="text"]:focus {
+    border-color: #4CAF50; 
+    background-color: #fff;
+    outline: none;
+}
+
+
+.btn-agregar-imagen {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 0;
+    
+    flex-grow: 0; 
+    flex-shrink: 0;
+}
+
+
+.btn-agregar-imagen a {
+    
+    width: 30px; 
+    height: 30px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Forma circular */
+    border-radius: 50%; 
+    
+    /* Color de fondo y borde */
+    background-color: #4CAF50; 
+    border: 2px solid #388E3C; 
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+
+.btn-agregar-imagen .fas.fa-plus {
+    color: white; 
+    font-size: 18px;
+}
+
+/* 4. Efecto hover */
+.btn-agregar-imagen:hover a {
+    background-color: #388E3C; 
+    transform: scale(1.05); 
+}
+

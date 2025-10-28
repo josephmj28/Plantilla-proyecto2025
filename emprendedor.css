@@ -1,0 +1,58 @@
+:root {
+    --color-primario:#019651;
+    --color-secundario:#f9d002;
+    --fondo-gris:#d9d9d9;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+.cuadrado-blanco {
+    background-color:white ;
+    height: 50vh;
+    width: 1400px;
+    margin: 20vh auto 0px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 15px;
+}
+
+.background {
+    background-image: url('images/bakground.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.buttoms{
+    display: flex;
+    gap: 20px;
+    height: 50px;
+    
+    
+}
+
+
+
+.buttoms .yellow {
+    background-color: var(--color-secundario);
+    padding: 6px 6px;
+    font-size: 15px;
+    border-radius: 20px;
+    border: none;
+    
+}
